@@ -11,6 +11,7 @@ function Products() {
 
   const url = import.meta.env.VITE_API_URL || 'http://localhost:5000';
 
+  
   // Load products on component mount
   useEffect(() => {
     async function loadProducts() {
