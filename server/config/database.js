@@ -81,7 +81,9 @@ async function connectDatabase() {
         host: process.env.SSH_HOST,
         port: 22,
         username: process.env.SSH_USER,
-        privateKey: privateKey
+        privateKey: privateKey,
+        keepaliveInterval: 10000,
+        keepaliveCountMax: 3
       });
     } catch (error) {
       console.error('❌ Error reading SSH key file:', error.message);
